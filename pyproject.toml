@@ -9,10 +9,11 @@ description = "Portable media infrastructure for Django."
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Thomas Belknap" }]
 dependencies = [
     "Django>=4.2",
-    "Pillow",
+    "Pillow>=13.0.0",
 ]
 classifiers = [
     "Framework :: Django",

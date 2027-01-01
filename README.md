@@ -525,4 +525,6 @@ The project intentionally avoids becoming a full CMS.
 
 ## 📄 License
 
-MIT License.
+WBR Media is free and open-source software released under the [MIT License](LICENSE).
+Nothing in this repository is proprietary or confidential by default; distribution
+and reuse are governed by the MIT License.
