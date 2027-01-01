@@ -27,7 +27,12 @@ def main() -> int:
         if relative == "scripts/validate_license.py":
             continue
         path = ROOT / relative
-        if path.is_file() and path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".gif"}:
+        if path.is_file() and path.suffix.lower() not in {
+            ".png",
+            ".jpg",
+            ".jpeg",
+            ".gif",
+        }:
             text = path.read_text(encoding="utf-8", errors="ignore").lower()
             if any(marker in text for marker in forbidden):
                 raise SystemExit(f"non-MIT licensing implication found in {relative}")
