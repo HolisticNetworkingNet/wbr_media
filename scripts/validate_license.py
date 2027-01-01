@@ -24,6 +24,8 @@ def main() -> int:
         ["git", "ls-files"], cwd=ROOT, text=True
     ).splitlines()
     for relative in tracked:
+        if relative == "scripts/validate_license.py":
+            continue
         path = ROOT / relative
         if path.is_file() and path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".gif"}:
             text = path.read_text(encoding="utf-8", errors="ignore").lower()
