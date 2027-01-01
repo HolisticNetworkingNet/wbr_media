@@ -3,8 +3,8 @@
 # ---------------------------------------------
 # Menu Goblin – Canonical Project Tree Generator
 #
-# Copyright (c) 2025 We Build Reactions.
-# Proprietary and confidential.
+# Copyright (c) 2025-2027 We Build Reactions.
+# Licensed under the MIT License. See LICENSE for details.
 #
 # This file is a generated architectural artifact.
 # It represents the intended high-level structure

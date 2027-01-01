@@ -9,6 +9,7 @@ description = "Portable media infrastructure for Django."
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Thomas Belknap" }]
 dependencies = [
     "Django>=4.2",
@@ -16,6 +17,7 @@ dependencies = [
 ]
 classifiers = [
     "Framework :: Django",
+    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.12",
     "Operating System :: OS Independent",

@@ -35,6 +35,9 @@ jobs:
       - name: Run Ruff lint checks
         run: python -m ruff check .
 
+      - name: Validate MIT license metadata
+        run: python scripts/validate_license.py
+
       - name: Check Ruff formatting
         run: python -m ruff format --check .
 
