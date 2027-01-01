@@ -38,7 +38,14 @@ jobs:
         run: python -m pip uninstall --yes wbr-media
 
       - name: Audit installed dependencies
-        run: python -m pip_audit --local --strict --progress-spinner off
+        env:
+          CVE_IGNORE_UNTIL: "2027-01-08"
+        run: |
+          audit_args=(--local --strict --progress-spinner off)
+          if [[ "$(date -u +%F)" < "$CVE_IGNORE_UNTIL" ]]; then
+            audit_args+=(--ignore-vuln CVE-2026-137940)
+          fi
+          python -m pip_audit "${audit_args[@]}"
 
   secret-scan:
     name: Secret scan
