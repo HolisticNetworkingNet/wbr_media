@@ -14,7 +14,6 @@ concurrency:
 jobs:
   publish:
     name: Validate and publish package
-    if: github.event.release.prerelease == false
     runs-on: ubuntu-latest
 
     environment:

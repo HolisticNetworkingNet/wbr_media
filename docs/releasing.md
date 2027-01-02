@@ -43,12 +43,14 @@ error, vulnerable dependency, unexpected package file, or possible secret.
 1. Update `project.version` in `pyproject.toml`.
 2. Run the local gates above and merge the change to `main`.
 3. Create a GitHub Release whose tag is `v<version>`, for example `v0.2.0`.
+   Release candidates use the corresponding PEP 440 version, such as
+   `v0.3.2rc1`, and should be marked as prereleases in GitHub.
 4. Publish the release only after the release commit contains the matching
    version and the intended source changes.
 
 The release workflow checks that the tag version matches `pyproject.toml` and
-that the checked-out commit is the release commit. Prereleases are not
-published to PyPI.
+that the checked-out commit is the release commit. Stable releases and
+prereleases are published to PyPI after passing the same validation gates.
 
 ## What the publish workflow does
 
